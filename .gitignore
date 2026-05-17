@@ -1,0 +1,15 @@
+﻿# Unity - ignores for all sub-projects
+Library/
+Temp/
+Obj/
+Build/
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.userprefs
+
+# Ignore all Logs and UserSettings folders across the repo
+Logs/
+UserSettings/
